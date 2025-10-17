@@ -1,0 +1,32 @@
+/* 🌄 Orqa fon — tabiat rasmi */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url('./snimok-ekrana-2024-08-08-v-20.45.53.png')
+              no-repeat center center/cover;
+}
+
+.clock-box {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 15px 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(6px);
+}
+
+.date {
+  font-size: 22px;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.time {
+  font-size: 40px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
